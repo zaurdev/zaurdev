@@ -26,17 +26,6 @@
   <img src="https://skillicons.dev/icons?i=php,flutter,dart,js,ts,py,java,vue,mysql,html,css,jquery,git" />
 </p>
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=zaurdev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zaurdev&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=zaurdev&theme=tokyonight&hide_border=true" />
-</p>
-
 ---
 
 <p align="center">
